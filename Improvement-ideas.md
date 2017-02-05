@@ -1,5 +1,5 @@
 ## Things we've decided about
-- send n and k as part of the json socket objects -- each client can choose own encoding n / k
+- send n and k as part of the json socket objects -- each client can choose own encoding n / k (DONE)
 - send auth data in the json socket objects
 - attach to database to store messages & usernames / keys
 - table w/ username & key. when you join, you provide your username & your key. usernames are unique.
